@@ -1,7 +1,7 @@
 {
-  "name": "aws-organization-formation",
-  "version": "1.0.17",
-  "description": "Infrastructure as code solution for AWS Organizations",
+  "name": "aws-landing-formation",
+  "version": "2.0.0-alpha.0",
+  "description": "Infrastructure as code for AWS Organizations and Landing Zones — a maintained continuation of org-formation-cli",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "pre-commit": [
@@ -24,15 +24,16 @@
     "resources/*"
   ],
   "bin": {
-    "aws-organization-formation": "dist/cli.js",
+    "aws-landing-formation": "dist/cli.js",
+    "alf": "dist/cli.js",
     "org-formation": "dist/cli.js",
     "ofn": "dist/cli.js"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/org-formation/org-formation-cli.git"
+    "url": "https://github.com/maddinek/aws-landing-formation.git"
   },
-  "author": "Olaf Conijn",
+  "author": "Martin Gaida (fork of org-formation-cli by Olaf Conijn)",
   "license": "MIT",
   "dependencies": {
     "@aws-sdk/client-cloudformation": "^3.637.0",
@@ -106,7 +107,11 @@
     "AWS",
     "CloudFormation",
     "ControlTower",
+    "LandingZone",
+    "Organizations",
     "StackSets",
-    "tool"
+    "IaC",
+    "RCP",
+    "SCP"
   ]
 }
